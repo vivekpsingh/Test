@@ -1,0 +1,7 @@
+@PokemonAPI_Solution_HostAddress = http://localhost:5166
+
+
+GET {{PokemonAPI_Solution_HostAddress}}/Pokemon/
+Accept: application/json
+
+###

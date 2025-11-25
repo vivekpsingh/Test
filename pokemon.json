@@ -1,0 +1,390 @@
+﻿[
+  {
+    "Id": 1,
+    "Name": "bulbasaur",
+    "Order": 1,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "overgrow",
+          "Url": "https://pokeapi.co/api/v2/Ability/65/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "chlorophyll",
+          "Url": "https://pokeapi.co/api/v2/Ability/34/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "grass",
+          "Url": "https://pokeapi.co/api/v2/Type/12/"
+        }
+      },
+      {
+        "Slot": 2,
+        "Type": {
+          "Name": "poison",
+          "Url": "https://pokeapi.co/api/v2/Type/4/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/1.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/1.png"
+    }
+  },
+  {
+    "Id": 2,
+    "Name": "ivysaur",
+    "Order": 2,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "overgrow",
+          "Url": "https://pokeapi.co/api/v2/Ability/65/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "chlorophyll",
+          "Url": "https://pokeapi.co/api/v2/Ability/34/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "grass",
+          "Url": "https://pokeapi.co/api/v2/Type/12/"
+        }
+      },
+      {
+        "Slot": 2,
+        "Type": {
+          "Name": "poison",
+          "Url": "https://pokeapi.co/api/v2/Type/4/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/2.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/2.png"
+    }
+  },
+  {
+    "Id": 3,
+    "Name": "venusaur",
+    "Order": 3,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "overgrow",
+          "Url": "https://pokeapi.co/api/v2/Ability/65/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "chlorophyll",
+          "Url": "https://pokeapi.co/api/v2/Ability/34/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "grass",
+          "Url": "https://pokeapi.co/api/v2/Type/12/"
+        }
+      },
+      {
+        "Slot": 2,
+        "Type": {
+          "Name": "poison",
+          "Url": "https://pokeapi.co/api/v2/Type/4/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/3.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/3.png"
+    }
+  },
+  {
+    "Id": 4,
+    "Name": "charmander",
+    "Order": 4,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "blaze",
+          "Url": "https://pokeapi.co/api/v2/Ability/66/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "solar-power",
+          "Url": "https://pokeapi.co/api/v2/Ability/94/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "fire",
+          "Url": "https://pokeapi.co/api/v2/Type/10/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/4.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/4.png"
+    }
+  },
+  {
+    "Id": 5,
+    "Name": "charmeleon",
+    "Order": 5,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "blaze",
+          "Url": "https://pokeapi.co/api/v2/Ability/66/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "solar-power",
+          "Url": "https://pokeapi.co/api/v2/Ability/94/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "fire",
+          "Url": "https://pokeapi.co/api/v2/Type/10/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/5.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/5.png"
+    }
+  },
+  {
+    "Id": 6,
+    "Name": "charizard",
+    "Order": 6,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "blaze",
+          "Url": "https://pokeapi.co/api/v2/Ability/66/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "solar-power",
+          "Url": "https://pokeapi.co/api/v2/Ability/94/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "fire",
+          "Url": "https://pokeapi.co/api/v2/Type/10/"
+        }
+      },
+      {
+        "Slot": 2,
+        "Type": {
+          "Name": "flying",
+          "Url": "https://pokeapi.co/api/v2/Type/3/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/6.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/6.png"
+    }
+  },
+  {
+    "Id": 7,
+    "Name": "squirtle",
+    "Order": 7,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "torrent",
+          "Url": "https://pokeapi.co/api/v2/Ability/67/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "rain-dish",
+          "Url": "https://pokeapi.co/api/v2/Ability/44/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "water",
+          "Url": "https://pokeapi.co/api/v2/Type/11/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/7.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/7.png"
+    }
+  },
+  {
+    "Id": 8,
+    "Name": "pikachu",
+    "Order": 8,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "torrent",
+          "Url": "https://pokeapi.co/api/v2/Ability/67/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "rain-dish",
+          "Url": "https://pokeapi.co/api/v2/Ability/44/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "water",
+          "Url": "https://pokeapi.co/api/v2/Type/11/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/8.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/8.png"
+    }
+  },
+  {
+    "Id": 9,
+    "Name": "blastoise",
+    "Order": 9,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "torrent",
+          "Url": "https://pokeapi.co/api/v2/Ability/67/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "rain-dish",
+          "Url": "https://pokeapi.co/api/v2/Ability/44/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "water",
+          "Url": "https://pokeapi.co/api/v2/Type/11/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/9.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/9.png"
+    }
+  },
+  {
+    "Id": 10,
+    "Name": "caterpie",
+    "Order": 10,
+    "Abilities": [
+      {
+        "Ability": {
+          "Name": "shield-dust",
+          "Url": "https://pokeapi.co/api/v2/Ability/19/"
+        },
+        "IsHidden": false,
+        "Slot": 1
+      },
+      {
+        "Ability": {
+          "Name": "run-away",
+          "Url": "https://pokeapi.co/api/v2/Ability/50/"
+        },
+        "IsHidden": true,
+        "Slot": 3
+      }
+    ],
+    "Types": [
+      {
+        "Slot": 1,
+        "Type": {
+          "Name": "bug",
+          "Url": "https://pokeapi.co/api/v2/Type/7/"
+        }
+      }
+    ],
+    "Sprites": {
+      "FrontDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/10.png",
+      "BackDefault": "https://raw.githubusercontent.com/PokeAPI/Sprites/master/Sprites/pokemon/back/10.png"
+    }
+  }
+]
